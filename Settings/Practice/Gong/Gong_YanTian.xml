@@ -198,7 +198,7 @@
 					</Neck>
 					<Neck Location="1" Kind="Chance">
 						<DisplayName>衍天</DisplayName>
-						<Desc>神识可推演万物生灭之序，自此可解析器物构造、以灵气重铸。</Desc>
+						<Desc>神识可推演万物生灭之序，解析与创造更为精纯，可触及更高阶的器物。</Desc>
 						<CostTime>600</CostTime>
 						<SuccessChange>1</SuccessChange>
 						<AddModifier>WFG_Mod_YanTian_Derive</AddModifier>

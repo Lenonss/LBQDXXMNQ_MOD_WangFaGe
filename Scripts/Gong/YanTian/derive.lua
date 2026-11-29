@@ -91,7 +91,7 @@ function D:Quote(M, npc, thing)
 	out.stuffName = out.stuff ~= nil and WFG.item:StuffName(out.stuff) or "未记录"
 
 	if (c.stage or 0) < def.gateDerive then
-		out.reason = "尚未踏入衍天境"
+		out.reason = "尚未踏入结丹境（第 5 境）"
 		out.cost = def:DeriveCost(out.lv, out.q, npc)
 		return out
 	end
@@ -122,7 +122,7 @@ function D:Parse(M, npc, thing, silent)
 	local c = M:Char(npc, true)
 	if c == nil then return false, "未找到角色数据" end
 	if (c.stage or 0) < def.gateDerive then
-		return false, "尚未踏入衍天境（须修至第 7 境·衍天境）"
+		return false, "尚未踏入结丹境（须第 5 境·灵息圆满）"
 	end
 	local defName = WFG.item:DefName(thing)
 	if defName == nil then return false, "无法识别该物品" end
@@ -213,7 +213,7 @@ function D:Create(M, npc, defName, count, gridKey, stuff, quality, ling)
 	local c = M:Char(npc, true)
 	if c == nil then return false, "未找到角色数据" end
 	if (c.stage or 0) < def.gateDerive then
-		return false, "尚未踏入衍天境"
+		return false, "尚未踏入结丹境（第 5 境）"
 	end
 	local e = self:Entry(c, defName)
 	if e == nil then return false, "素材库中没有此物" end
@@ -264,7 +264,7 @@ function D:QuoteCreate(M, npc, defName, count, stuff, quality, ling)
 	if c == nil then out.reason = "未找到角色数据" return out end
 	local e = self:Entry(c, defName)
 	if e == nil then out.reason = "素材库中没有此物" return out end
-	if (c.stage or 0) < def.gateDerive then out.reason = "尚未踏入衍天境" return out end
+	if (c.stage or 0) < def.gateDerive then out.reason = "尚未踏入结丹境（第 5 境）" return out end
 
 	count = math.max(1, math.floor(num(count, 1)))
 	local maxBatch = def:BatchMax(c.stage)

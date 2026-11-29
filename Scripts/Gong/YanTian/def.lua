@@ -43,7 +43,7 @@ D.stageName = {
 
 -- 关键境界节点（值为 GetGLevel() 返回的境界层，须与 Gong XML 的 Level 对齐）
 D.stageFly    = 6    -- 灵子飞升
-D.stageDerive = 9    -- 衍天境
+D.stageDerive = 5    -- 结丹·灵息圆满（与秘籍 Dan1 对齐，学完即可施展）
 D.stageGuard  = 10   -- 避天机
 D.stageFinal  = 12   -- 天门
 
@@ -130,8 +130,8 @@ D.build = {
 
 -- 数值查询
 function D:MaxDeriveLevel(stage)
-	if stage < D.stageFly then return 0 end
-	return math.floor(D.derive.maxLevelBase + (stage - D.stageFly) * D.derive.maxLevelPerStage)
+	if stage < D.gateDerive then return 0 end
+	return math.floor(D.derive.maxLevelBase + (stage - D.gateDerive) * D.derive.maxLevelPerStage)
 end
 
 function D:DeriveCost(level, quality, npc)

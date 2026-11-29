@@ -194,7 +194,7 @@ function WFG.ui:HtmlLib(npc, mod)
 	end
 	local c = mod:Char(npc, true)
 	if c == nil or (c.stage or 0) < WFG.YanTianDef.gateDerive then
-		out[#out + 1] = col(C_DIM, "需踏入衍天境（第 8 境）方可解析与创造。")
+		out[#out + 1] = col(C_DIM, "需踏入结丹境（第 5 境）方可解析与创造。")
 		return table.concat(out)
 	end
 	local tb = self:LibList(npc, mod)
