@@ -272,13 +272,15 @@
 	<!-- ============ 衍天诀：衍天珠 · 佩带心境与恢复 ============ -->
 	<Modifier Name="WFG_Mod_YanTian_ZhuEquip" Type="Normal">
 		<DisplayName>衍天珠</DisplayName>
-		<Desc>佩带衍天珠：心境 +100，缓慢恢复伤势，并持续回复气血与灵气。</Desc>
+		<Desc>佩带衍天珠：心境 +100、心情 +100，修炼速度 +30%，缓慢恢复伤势，并持续回复气血与灵气。</Desc>
 		<MaxStack>1</MaxStack>
 		<Duration>-1</Duration>
 		<Display>0</Display>
 		<Sync>1</Sync>
 		<Properties>
 			<li Name="MindStateBaseValue" AddV="100"/>
+			<li Name="BaseEmotionAddV" AddV="100"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="0.3"/>
 			<li Name="RecoveryPower" AddP="0.5"/>
 		</Properties>
 	</Modifier>
